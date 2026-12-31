@@ -32,7 +32,7 @@ nav a { color: #536158; text-decoration: none; font-size: .8rem; font-weight: 60
 nav a:hover, nav a:focus-visible { color: #b55034; }
 .hero { min-height: 560px; padding: 88px 5.5% 66px; position: relative; display: grid; grid-template-columns: 1fr .8fr; align-items: center; overflow: hidden; }
 .hero-copy { position: relative; z-index: 1; max-width: 540px; }
-.kicker, .eyebrow, .topic-number, .about-label, .art-caption, .hero-index, .copyright { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: .09em; }
+.kicker, .eyebrow, .topic-number, .art-caption, .hero-index, .copyright { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: .09em; }
 .kicker { display: flex; align-items: center; gap: 9px; color: var(--green); font-size: .67rem; margin: 0 0 30px; }
 .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #71944f; box-shadow: 0 0 0 4px #71944f20; }
 h1, h2, h3, p { margin-top: 0; }
@@ -70,21 +70,13 @@ h2 { font-size: clamp(2rem, 3.5vw, 3rem); letter-spacing: -.065em; line-height: 
 .card-arrow { position: absolute; right: 22px; bottom: 21px; color: var(--green); font-size: 1rem; }
 .coming-note { text-align: center; margin: 22px 0 0; color: #69766b; font-size: .72rem; }
 .coming-note span { color: #d46745; margin-right: 5px; }
-.about-section { border-top: 1px solid var(--line); padding: 78px 5.5% 88px; display: grid; grid-template-columns: .8fr 1.5fr .5fr; gap: 35px; align-items: start; }
-.about-label { display: flex; align-items: center; gap: 12px; color: #78837b; font-size: .56rem; white-space: nowrap; padding-top: 11px; }
-.about-rule { display: block; width: 32px; height: 1px; background: #b9c3b8; }
-.about-copy h2 { font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 19px; }
-.about-copy p { max-width: 490px; color: var(--muted); font-size: .86rem; line-height: 1.75; margin-bottom: 22px; }
-.about-stamp { width: 96px; height: 96px; border: 1px solid #b8c4b7; color: var(--green); border-radius: 50%; justify-self: end; display: flex; align-items: center; justify-content: center; flex-direction: column; transform: rotate(11deg); font: 500 .48rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .12em; }
-.about-stamp strong { font-size: 1.3rem; font-weight: 400; line-height: 1.1; }
 .site-footer { min-height: 78px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); gap: 16px; }
 .footer-brand { text-decoration: none; font: 600 .9rem ui-sans-serif, system-ui, sans-serif; letter-spacing: -.03em; }.site-footer p { color: #7b857e; font-size: .68rem; margin: 0; }.copyright { color: #7b857e; font-size: .52rem; }
 @media (max-width: 760px) {
   .site-header, main, .site-footer { width: min(100% - 40px, 560px); }
   .site-header { height: 70px; }.hero { min-height: auto; padding: 72px 0 58px; grid-template-columns: 1fr; }.hero-art { width: min(85%, 340px); justify-self: center; margin: 42px auto 0; }.hero-index { left: 0; bottom: 13px; }
   .section-heading { align-items: start; flex-direction: column; gap: 12px; }.topic-grid { grid-template-columns: 1fr; gap: 12px; }.topic-card { min-height: 215px; }.topic-icon { margin-top: 18px; }.notes-section { padding: 60px 0; }
-  .about-section { padding: 60px 0; grid-template-columns: 1fr; gap: 20px; }.about-stamp { position: absolute; right: max(20px, calc((100vw - 560px) / 2)); margin-top: 35px; width: 74px; height: 74px; }.about-copy { padding-right: 45px; }.about-label { padding: 0; }
   .site-footer { min-height: 100px; flex-wrap: wrap; padding-block: 18px; }.site-footer p { order: 1; width: 100%; }.copyright { margin-left: auto; }
 }
-@media (max-width: 390px) { .site-header, main, .site-footer { width: calc(100% - 32px); } nav { gap: 1rem; } .hero { padding-top: 58px; } h1 { font-size: 3.55rem; }.about-copy { padding-right: 0; }.about-stamp { position: static; justify-self: start; margin-top: 0; } }
+@media (max-width: 390px) { .site-header, main, .site-footer { width: calc(100% - 32px); } nav { gap: 1rem; } .hero { padding-top: 58px; } h1 { font-size: 3.55rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.text-link span { transition: none; } }

@@ -1,18 +1,22 @@
-# Coding Sardar static site
+# Coding Sardar
 
-A small, dependency-free static landing page for `codingsardar.com`. It uses plain HTML, CSS, and one local SVG favicon. There is no backend, database, paid API, or build step.
+An Angular landing page for Coding Sardar, built as a static site for GitHub Pages.
 
-## Preview locally
+## Run locally
 
-Open `index.html` directly in a browser, or serve this folder with any local static file server.
+```sh
+npm ci
+npm start
+```
 
-## Publish with GitHub Pages
+## Build
 
-1. Create a **public** GitHub repository and upload the contents of this folder to its root.
-2. In the repository, open **Settings → Pages** and choose **Deploy from a branch**, then select the `main` branch and `/ (root)`. The included `CNAME` file sets `codingsardar.com` as the custom domain.
-3. In the Route 53 hosted zone, add four apex `A` records for `@` pointing to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. Add a `www` `CNAME` pointing to `arpanspeaks.github.io`.
-4. Keep the existing Route 53 `NS` and `SOA` records. Once DNS is set and GitHub has issued the certificate, enable **Enforce HTTPS** in **Settings → Pages**.
+```sh
+npm run build
+```
 
-GitHub Pages is available for public repositories on GitHub Free. The page itself adds no AWS hosting resources or AWS usage charges. Your existing domain registration and Route 53 hosted zone may still have their normal registrar or DNS charges.
+The production files are written to `dist/codingsardar/browser`.
 
-For current domain setup details, see [GitHub's custom domain guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+## GitHub Pages
+
+The workflow in `.github/workflows/deploy-pages.yml` builds and deploys on pushes to `main`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. It uses `/` as the base path when the root `CNAME` file is present; otherwise it builds for the repository path. Keep `CNAME` at the repository root when using the custom domain.
