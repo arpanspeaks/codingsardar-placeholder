@@ -34,11 +34,11 @@ nav a:hover, nav a:focus-visible { color: #b55034; }
 .eyebrow, .copyright { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: .09em; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-.intro { min-height: 590px; padding: 100px 9% 112px; display: flex; align-items: center; }
-.intro-copy { max-width: 760px; }
+.intro { width: 100%; min-height: 500px; padding: 88px 7% 96px; display: flex; align-items: center; justify-content: center; }
+.intro-copy { width: min(100%, 900px); max-width: 900px; }
 .eyebrow { display: flex; align-items: center; gap: 10px; color: #7b6145; font-size: .61rem; margin-bottom: 22px; }
 .eyebrow-line { display: inline-block; width: 25px; height: 1px; background: #b87555; }
-h1 { font-size: clamp(3.6rem, 7vw, 6.3rem); line-height: .96; letter-spacing: -.08em; margin-bottom: 26px; font-weight: 600; }
+h1 { font-size: clamp(3.1rem, 4.6vw, 4rem); line-height: .98; letter-spacing: -.08em; margin-bottom: 26px; font-weight: 600; }
 h1 em { color: var(--green); font-style: normal; }
 .intro-text { max-width: 470px; color: var(--muted); font-size: 1rem; line-height: 1.8; margin-bottom: 30px; }
 .intro-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
@@ -56,6 +56,9 @@ h2 { font-size: clamp(2rem, 3.3vw, 3rem); letter-spacing: -.065em; line-height: 
 .contact p:not(.eyebrow) { margin: 0; color: #d0d9ce; font-size: .8rem; }
 .button--light { z-index: 1; flex-shrink: 0; color: var(--green); background: #f5f3ed; }
 .button--light:hover { background: #e7ebe2; }
+.contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 11px; }
+.button--outline { color: #f5f3ed; border: 1px solid #9fb0a0; background: transparent; }
+.button--outline:hover { color: var(--green); border-color: #f5f3ed; background: #f5f3ed; }
 .copyright { color: #7b857e; font-size: .52rem; }
 .site-footer { min-height: 78px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); gap: 16px; }
 .footer-brand { text-decoration: none; font: 600 .9rem ui-sans-serif, system-ui, sans-serif; letter-spacing: -.03em; }.site-footer p { color: #7b857e; font-size: .68rem; margin: 0; }.copyright { color: #7b857e; font-size: .52rem; }
@@ -167,5 +170,6 @@ h2 { font-size: clamp(2rem, 3.3vw, 3rem); letter-spacing: -.065em; line-height: 
   .resume-role li { font-size: .7rem; }
   .about-heading-row h2 { font-size: clamp(2.6rem, 12vw, 3.4rem); }
   .contact { align-items: flex-start; flex-direction: column; }
+  .contact-actions { align-items: flex-start; flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.button { transition: none; } }
